@@ -1,0 +1,1245 @@
+{
+  "seed": 20261130,
+  "B_bootstrap": 10000,
+  "n_permutation": 30,
+  "data": {
+    "corpus_artists": 1433,
+    "silver_pool": 1309,
+    "pool_is_advisory": true,
+    "gold_adjudicated_rows": 40,
+    "gold_scored": 36,
+    "encoder": "hashed-char-ngram-svd-384 (OFFLINE STAND-IN)",
+    "dim": 384,
+    "silver_distribution": {
+      "Trap": 494,
+      "Boom Bap": 397,
+      "G-Funk": 140,
+      "Jazz Rap": 107,
+      "Drill": 51,
+      "Horrorcore": 43,
+      "Memphis": 40,
+      "Crunk": 17,
+      "Hyphy": 11,
+      "Bounce": 9
+    }
+  },
+  "confusion_rag_k3": {
+    "labels": [
+      "Trap",
+      "Crunk",
+      "Memphis",
+      "G-Funk",
+      "Hyphy",
+      "Boom Bap",
+      "Drill",
+      "Bounce",
+      "Jazz Rap",
+      "Horrorcore"
+    ],
+    "matrix": [
+      [
+        7,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "per_class_f1_rag_k3": {
+    "Trap": 0.4516,
+    "Crunk": 0.0,
+    "Memphis": 0.0,
+    "G-Funk": 0.0,
+    "Hyphy": 0.0,
+    "Boom Bap": 0.0,
+    "Drill": 0.0,
+    "Bounce": 0.0,
+    "Jazz Rap": 0.0,
+    "Horrorcore": 0.0
+  },
+  "systems": {
+    "rag_k3": {
+      "accuracy": 0.1944,
+      "micro_f1": 0.1944,
+      "macro_f1": 0.0452,
+      "weighted_f1": 0.1505,
+      "retrieval": {
+        "k=3": {
+          "p_at_k": 0.17592592592592593,
+          "hit_at_k": 0.2222222222222222,
+          "ndcg_at_k": 0.18455190185396395,
+          "recall_at_k_degenerate": 0.0010683760683760683
+        },
+        "k=5": {
+          "p_at_k": 0.16666666666666666,
+          "hit_at_k": 0.25,
+          "ndcg_at_k": 0.18410885104580935,
+          "recall_at_k_degenerate": 0.0017006484758042494
+        },
+        "k=10": {
+          "p_at_k": 0.18333333333333335,
+          "hit_at_k": 0.2777777777777778,
+          "ndcg_at_k": 0.2204854811014871,
+          "recall_at_k_degenerate": 0.003997009524973188
+        },
+        "mrr": 0.19814814814814813
+      },
+      "n": 36,
+      "grading_eligible": true
+    },
+    "rag_k5": {
+      "accuracy": 0.1667,
+      "micro_f1": 0.1667,
+      "macro_f1": 0.0387,
+      "weighted_f1": 0.129,
+      "retrieval": {
+        "k=3": {
+          "p_at_k": 0.17592592592592593,
+          "hit_at_k": 0.2222222222222222,
+          "ndcg_at_k": 0.18455190185396395,
+          "recall_at_k_degenerate": 0.0010683760683760683
+        },
+        "k=5": {
+          "p_at_k": 0.16666666666666666,
+          "hit_at_k": 0.25,
+          "ndcg_at_k": 0.18410885104580935,
+          "recall_at_k_degenerate": 0.0017006484758042494
+        },
+        "k=10": {
+          "p_at_k": 0.18333333333333335,
+          "hit_at_k": 0.2777777777777778,
+          "ndcg_at_k": 0.2204854811014871,
+          "recall_at_k_degenerate": 0.003997009524973188
+        },
+        "mrr": 0.19814814814814813
+      },
+      "n": 36,
+      "grading_eligible": true
+    },
+    "rag_k10": {
+      "accuracy": 0.1944,
+      "micro_f1": 0.1944,
+      "macro_f1": 0.0539,
+      "weighted_f1": 0.1483,
+      "retrieval": {
+        "k=3": {
+          "p_at_k": 0.17592592592592593,
+          "hit_at_k": 0.2222222222222222,
+          "ndcg_at_k": 0.18455190185396395,
+          "recall_at_k_degenerate": 0.0010683760683760683
+        },
+        "k=5": {
+          "p_at_k": 0.16666666666666666,
+          "hit_at_k": 0.25,
+          "ndcg_at_k": 0.18410885104580935,
+          "recall_at_k_degenerate": 0.0017006484758042494
+        },
+        "k=10": {
+          "p_at_k": 0.18333333333333335,
+          "hit_at_k": 0.2777777777777778,
+          "ndcg_at_k": 0.2204854811014871,
+          "recall_at_k_degenerate": 0.003997009524973188
+        },
+        "mrr": 0.19814814814814813
+      },
+      "n": 36,
+      "grading_eligible": true
+    },
+    "majority": {
+      "accuracy": 0.3333,
+      "micro_f1": 0.3333,
+      "macro_f1": 0.05,
+      "weighted_f1": 0.1667,
+      "retrieval": {},
+      "n": 36,
+      "grading_eligible": true
+    },
+    "stratified_random": {
+      "accuracy": 0.1111,
+      "micro_f1": 0.1111,
+      "macro_f1": 0.0416,
+      "weighted_f1": 0.1028,
+      "retrieval": {},
+      "n": 36,
+      "grading_eligible": true
+    },
+    "prototype": {
+      "accuracy": 0.1667,
+      "micro_f1": 0.1667,
+      "macro_f1": 0.0598,
+      "weighted_f1": 0.154,
+      "retrieval": {},
+      "n": 36,
+      "grading_eligible": true
+    },
+    "rag_k3_no_region_era": {
+      "accuracy": 0.1944,
+      "micro_f1": 0.1944,
+      "macro_f1": 0.0452,
+      "weighted_f1": 0.1505,
+      "retrieval": {
+        "k=3": {
+          "p_at_k": 0.17592592592592593,
+          "hit_at_k": 0.2222222222222222,
+          "ndcg_at_k": 0.18455190185396395,
+          "recall_at_k_degenerate": 0.0010705431597926526
+        },
+        "k=5": {
+          "p_at_k": 0.16666666666666666,
+          "hit_at_k": 0.25,
+          "ndcg_at_k": 0.18410885104580935,
+          "recall_at_k_degenerate": 0.0017037803396065293
+        },
+        "k=10": {
+          "p_at_k": 0.18333333333333335,
+          "hit_at_k": 0.2777777777777778,
+          "ndcg_at_k": 0.2204854811014871,
+          "recall_at_k_degenerate": 0.004002684101844383
+        },
+        "mrr": 0.19814814814814813
+      },
+      "n": 36,
+      "grading_eligible": true
+    },
+    "rag_k3_no_trope_keyword": {
+      "accuracy": 0.1944,
+      "micro_f1": 0.1944,
+      "macro_f1": 0.0452,
+      "weighted_f1": 0.1505,
+      "retrieval": {
+        "k=3": {
+          "p_at_k": 0.17592592592592593,
+          "hit_at_k": 0.2222222222222222,
+          "ndcg_at_k": 0.18455190185396395,
+          "recall_at_k_degenerate": 0.0011754516208859192
+        },
+        "k=5": {
+          "p_at_k": 0.16666666666666666,
+          "hit_at_k": 0.25,
+          "ndcg_at_k": 0.18410885104580935,
+          "recall_at_k_degenerate": 0.0018710571215676437
+        },
+        "k=10": {
+          "p_at_k": 0.18611111111111112,
+          "hit_at_k": 0.3055555555555556,
+          "ndcg_at_k": 0.22924839434553515,
+          "recall_at_k_degenerate": 0.0049483477162342035
+        },
+        "mrr": 0.20162037037037037
+      },
+      "n": 36,
+      "grading_eligible": true
+    }
+  },
+  "pre_registered_family": {
+    "m": 8,
+    "alpha": 0.05,
+    "procedure": "Benjamini-Hochberg step-up",
+    "declared_before_inspecting_outcomes": true,
+    "comparisons": [
+      {
+        "id": "H1",
+        "system_a": "rag_k3",
+        "system_b": "majority",
+        "delta_accuracy": -0.1389,
+        "ci95": [
+          -0.25,
+          -0.0278
+        ],
+        "p_bootstrap": 0.020997900209979003,
+        "mcnemar": {
+          "b": 0,
+          "c": 5,
+          "discordant": 5,
+          "test": "exact_binomial",
+          "statistic": 0.0,
+          "p_value": 0.0625
+        },
+        "q_value_bh": 0.08399,
+        "reject_h0": false
+      },
+      {
+        "id": "H2",
+        "system_a": "rag_k5",
+        "system_b": "majority",
+        "delta_accuracy": -0.1667,
+        "ci95": [
+          -0.3056,
+          -0.0556
+        ],
+        "p_bootstrap": 0.011998800119988001,
+        "mcnemar": {
+          "b": 0,
+          "c": 6,
+          "discordant": 6,
+          "test": "exact_binomial",
+          "statistic": 0.0,
+          "p_value": 0.03125
+        },
+        "q_value_bh": 0.08399,
+        "reject_h0": false
+      },
+      {
+        "id": "H3",
+        "system_a": "rag_k10",
+        "system_b": "majority",
+        "delta_accuracy": -0.1389,
+        "ci95": [
+          -0.2778,
+          0.0
+        ],
+        "p_bootstrap": 0.050594940505949405,
+        "mcnemar": {
+          "b": 1,
+          "c": 6,
+          "discordant": 7,
+          "test": "exact_binomial",
+          "statistic": 1.0,
+          "p_value": 0.125
+        },
+        "q_value_bh": 0.13492,
+        "reject_h0": false
+      },
+      {
+        "id": "H4",
+        "system_a": "rag_k3",
+        "system_b": "stratified_random",
+        "delta_accuracy": 0.0833,
+        "ci95": [
+          -0.0833,
+          0.25
+        ],
+        "p_bootstrap": 0.31316868313168683,
+        "mcnemar": {
+          "b": 6,
+          "c": 3,
+          "discordant": 9,
+          "test": "exact_binomial",
+          "statistic": 6.0,
+          "p_value": 0.5078125
+        },
+        "q_value_bh": 0.62634,
+        "reject_h0": false
+      },
+      {
+        "id": "H5",
+        "system_a": "rag_k3",
+        "system_b": "prototype",
+        "delta_accuracy": 0.0278,
+        "ci95": [
+          -0.0556,
+          0.1389
+        ],
+        "p_bootstrap": 0.5778422157784222,
+        "mcnemar": {
+          "b": 2,
+          "c": 1,
+          "discordant": 3,
+          "test": "exact_binomial",
+          "statistic": 2.0,
+          "p_value": 1.0
+        },
+        "q_value_bh": 0.92455,
+        "reject_h0": false
+      },
+      {
+        "id": "H6",
+        "system_a": "rag_k3",
+        "system_b": "rag_k10",
+        "delta_accuracy": 0.0,
+        "ci95": [
+          -0.0833,
+          0.0833
+        ],
+        "p_bootstrap": 1.0,
+        "mcnemar": {
+          "b": 1,
+          "c": 1,
+          "discordant": 2,
+          "test": "exact_binomial",
+          "statistic": 1.0,
+          "p_value": 1.0
+        },
+        "q_value_bh": 1.0,
+        "reject_h0": false
+      },
+      {
+        "id": "H7",
+        "system_a": "rag_k3",
+        "system_b": "rag_k3_no_region_era",
+        "delta_accuracy": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_bootstrap": 1.0,
+        "mcnemar": {
+          "b": 0,
+          "c": 0,
+          "discordant": 0,
+          "test": "none",
+          "statistic": 0.0,
+          "p_value": 1.0
+        },
+        "q_value_bh": 1.0,
+        "reject_h0": false
+      },
+      {
+        "id": "H8",
+        "system_a": "rag_k3",
+        "system_b": "rag_k3_no_trope_keyword",
+        "delta_accuracy": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_bootstrap": 1.0,
+        "mcnemar": {
+          "b": 0,
+          "c": 0,
+          "discordant": 0,
+          "test": "none",
+          "statistic": 0.0,
+          "p_value": 1.0
+        },
+        "q_value_bh": 1.0,
+        "reject_h0": false
+      }
+    ],
+    "n_rejected": 0
+  },
+  "permutation_importance": {
+    "baseline_macro_f1": 0.0452,
+    "channels": [
+      {
+        "channel": "trope_keyword",
+        "mean_macro_f1_drop": 0.0027,
+        "sd": 0.0034,
+        "ci95": [
+          -0.0015,
+          0.0107
+        ],
+        "repeats": 30
+      },
+      {
+        "channel": "region_era",
+        "mean_macro_f1_drop": -0.0001,
+        "sd": 0.0004,
+        "ci95": [
+          -0.0015,
+          0.0
+        ],
+        "repeats": 30
+      },
+      {
+        "channel": "primary_genre",
+        "mean_macro_f1_drop": -0.0104,
+        "sd": 0.0199,
+        "ci95": [
+          -0.0529,
+          0.0162
+        ],
+        "repeats": 30
+      },
+      {
+        "channel": "secondary_genre",
+        "mean_macro_f1_drop": -0.0116,
+        "sd": 0.0088,
+        "ci95": [
+          -0.0265,
+          0.0013
+        ],
+        "repeats": 30
+      },
+      {
+        "channel": "embedding_label_locality",
+        "mean_macro_f1_drop": -0.0166,
+        "sd": 0.0226,
+        "ci95": [
+          -0.0591,
+          0.0131
+        ],
+        "repeats": 30
+      }
+    ]
+  },
+  "local_explanations": [
+    {
+      "object_id": "rym-01228",
+      "artist": "The Coup",
+      "gold": "Boom Bap",
+      "predicted": "Jazz Rap",
+      "vote_confidence": 0.667,
+      "gold_label_in_top5": true,
+      "neighbours": [
+        {
+          "artist": "Gang Starr",
+          "silver": "Jazz Rap",
+          "cosine": 0.8969
+        },
+        {
+          "artist": "C.L. Smooth",
+          "silver": "Jazz Rap",
+          "cosine": 0.8969
+        },
+        {
+          "artist": "Too Short",
+          "silver": "G-Funk",
+          "cosine": 0.8792
+        },
+        {
+          "artist": "Paris",
+          "silver": "G-Funk",
+          "cosine": 0.8778
+        },
+        {
+          "artist": "Eric B.",
+          "silver": "Boom Bap",
+          "cosine": 0.8748
+        }
+      ]
+    },
+    {
+      "object_id": "rym-00594",
+      "artist": "J Dilla",
+      "gold": "Bounce",
+      "predicted": "Boom Bap",
+      "vote_confidence": 1.0,
+      "gold_label_in_top5": false,
+      "neighbours": [
+        {
+          "artist": "Oh No",
+          "silver": "Boom Bap",
+          "cosine": 0.9252
+        },
+        {
+          "artist": "Guilty Simpson",
+          "silver": "Boom Bap",
+          "cosine": 0.9228
+        },
+        {
+          "artist": "MF DOOM",
+          "silver": "Boom Bap",
+          "cosine": 0.9033
+        },
+        {
+          "artist": "Black Milk",
+          "silver": "Boom Bap",
+          "cosine": 0.9006
+        },
+        {
+          "artist": "Adrian Younge",
+          "silver": "Boom Bap",
+          "cosine": 0.8992
+        }
+      ]
+    },
+    {
+      "object_id": "rym-01074",
+      "artist": "Rubberoom",
+      "gold": "Crunk",
+      "predicted": "Boom Bap",
+      "vote_confidence": 0.667,
+      "gold_label_in_top5": false,
+      "neighbours": [
+        {
+          "artist": "Del the Funky Homosapien",
+          "silver": "Boom Bap",
+          "cosine": 0.98
+        },
+        {
+          "artist": "Doomtree",
+          "silver": "Boom Bap",
+          "cosine": 0.9275
+        },
+        {
+          "artist": "Kill the Vultures",
+          "silver": "Jazz Rap",
+          "cosine": 0.9209
+        },
+        {
+          "artist": "Gangrene",
+          "silver": "Boom Bap",
+          "cosine": 0.9157
+        },
+        {
+          "artist": "Company Flow",
+          "silver": "Boom Bap",
+          "cosine": 0.9085
+        }
+      ]
+    },
+    {
+      "object_id": "rym-00363",
+      "artist": "Dej Loaf",
+      "gold": "Boom Bap",
+      "predicted": "Trap",
+      "vote_confidence": 1.0,
+      "gold_label_in_top5": false,
+      "neighbours": [
+        {
+          "artist": "\u00a5$",
+          "silver": "Trap",
+          "cosine": 1.0
+        },
+        {
+          "artist": "TiaCorine",
+          "silver": "Trap",
+          "cosine": 1.0
+        },
+        {
+          "artist": "Tanna Leone",
+          "silver": "Trap",
+          "cosine": 1.0
+        },
+        {
+          "artist": "Takeoff",
+          "silver": "Trap",
+          "cosine": 1.0
+        },
+        {
+          "artist": "Swae Lee",
+          "silver": "Trap",
+          "cosine": 1.0
+        }
+      ]
+    },
+    {
+      "object_id": "rym-00354",
+      "artist": "Dave Blunts",
+      "gold": "Jazz Rap",
+      "predicted": "Trap",
+      "vote_confidence": 0.667,
+      "gold_label_in_top5": false,
+      "neighbours": [
+        {
+          "artist": "Trippie Redd",
+          "silver": "Trap",
+          "cosine": 0.8767
+        },
+        {
+          "artist": "Destroy Lonely",
+          "silver": "Trap",
+          "cosine": 0.8612
+        },
+        {
+          "artist": "Lil Shine",
+          "silver": "Drill",
+          "cosine": 0.845
+        },
+        {
+          "artist": "wifisfuneral",
+          "silver": "Trap",
+          "cosine": 0.828
+        },
+        {
+          "artist": "Juice WRLD",
+          "silver": "Trap",
+          "cosine": 0.828
+        }
+      ]
+    },
+    {
+      "object_id": "rym-00109",
+      "artist": "BADBADNOTGOOD",
+      "gold": "Trap",
+      "predicted": "Jazz Rap",
+      "vote_confidence": 0.667,
+      "gold_label_in_top5": false,
+      "neighbours": [
+        {
+          "artist": "Count Bass D",
+          "silver": "Jazz Rap",
+          "cosine": 0.8965
+        },
+        {
+          "artist": "Eric B.",
+          "silver": "Boom Bap",
+          "cosine": 0.8623
+        },
+        {
+          "artist": "Pete Rock",
+          "silver": "Jazz Rap",
+          "cosine": 0.8525
+        },
+        {
+          "artist": "Adrian Younge",
+          "silver": "Boom Bap",
+          "cosine": 0.8463
+        },
+        {
+          "artist": "CunninLynguists",
+          "silver": "Boom Bap",
+          "cosine": 0.8456
+        }
+      ]
+    },
+    {
+      "object_id": "rym-00636",
+      "artist": "Joyner Lucas",
+      "gold": "Jazz Rap",
+      "predicted": "Trap",
+      "vote_confidence": 1.0,
+      "gold_label_in_top5": false,
+      "neighbours": [
+        {
+          "artist": "Vic Mensa",
+          "silver": "Trap",
+          "cosine": 1.0
+        },
+        {
+          "artist": "Baby Keem",
+          "silver": "Trap",
+          "cosine": 1.0
+        },
+        {
+          "artist": "The Cool Kids",
+          "silver": "Trap",
+          "cosine": 0.9396
+        },
+        {
+          "artist": "Merlyn Wood",
+          "silver": "Trap",
+          "cosine": 0.9396
+        },
+        {
+          "artist": "Cardi B",
+          "silver": "Trap",
+          "cosine": 0.9396
+        }
+      ]
+    },
+    {
+      "object_id": "rym-01242",
+      "artist": "The Koreatown Oddity",
+      "gold": "Trap",
+      "predicted": "Jazz Rap",
+      "vote_confidence": 1.0,
+      "gold_label_in_top5": false,
+      "neighbours": [
+        {
+          "artist": "Quelle Chris",
+          "silver": "Jazz Rap",
+          "cosine": 1.0
+        },
+        {
+          "artist": "Moor Mother",
+          "silver": "Jazz Rap",
+          "cosine": 0.9555
+        },
+        {
+          "artist": "Messiah Musik",
+          "silver": "Jazz Rap",
+          "cosine": 0.9555
+        },
+        {
+          "artist": "Medslaus",
+          "silver": "Jazz Rap",
+          "cosine": 0.9555
+        },
+        {
+          "artist": "Kenny Segal",
+          "silver": "Jazz Rap",
+          "cosine": 0.9555
+        }
+      ]
+    },
+    {
+      "object_id": "rym-00634",
+      "artist": "Jonwayne",
+      "gold": "Jazz Rap",
+      "predicted": "Boom Bap",
+      "vote_confidence": 1.0,
+      "gold_label_in_top5": false,
+      "neighbours": [
+        {
+          "artist": "Mood",
+          "silver": "Boom Bap",
+          "cosine": 1.0
+        },
+        {
+          "artist": "Living Legends",
+          "silver": "Boom Bap",
+          "cosine": 1.0
+        },
+        {
+          "artist": "Gift of Gab",
+          "silver": "Boom Bap",
+          "cosine": 1.0
+        },
+        {
+          "artist": "Dudley Perkins",
+          "silver": "Boom Bap",
+          "cosine": 1.0
+        },
+        {
+          "artist": "Danger Mouse",
+          "silver": "Boom Bap",
+          "cosine": 1.0
+        }
+      ]
+    },
+    {
+      "object_id": "rym-00821",
+      "artist": "Makaveli",
+      "gold": "Trap",
+      "predicted": "G-Funk",
+      "vote_confidence": 1.0,
+      "gold_label_in_top5": false,
+      "neighbours": [
+        {
+          "artist": "WC",
+          "silver": "G-Funk",
+          "cosine": 0.8965
+        },
+        {
+          "artist": "Vontel",
+          "silver": "G-Funk",
+          "cosine": 0.8965
+        },
+        {
+          "artist": "Tha Eastsidaz",
+          "silver": "G-Funk",
+          "cosine": 0.8965
+        },
+        {
+          "artist": "Tha Dogg Pound",
+          "silver": "G-Funk",
+          "cosine": 0.8965
+        },
+        {
+          "artist": "Outlawz",
+          "silver": "G-Funk",
+          "cosine": 0.8965
+        }
+      ]
+    },
+    {
+      "object_id": "rym-00398",
+      "artist": "Drakeo the Ruler",
+      "gold": "Memphis",
+      "predicted": "Trap",
+      "vote_confidence": 0.667,
+      "gold_label_in_top5": false,
+      "neighbours": [
+        {
+          "artist": "Shoreline Mafia",
+          "silver": "Trap",
+          "cosine": 0.9323
+        },
+        {
+          "artist": "JoogSZN",
+          "silver": "Trap",
+          "cosine": 0.9323
+        },
+        {
+          "artist": "Young Slo-Be",
+          "silver": "Hyphy",
+          "cosine": 0.9041
+        },
+        {
+          "artist": "SOB x RBE",
+          "silver": "Hyphy",
+          "cosine": 0.8836
+        },
+        {
+          "artist": "Mozzy",
+          "silver": "Trap",
+          "cosine": 0.8836
+        }
+      ]
+    },
+    {
+      "object_id": "rym-00590",
+      "artist": "Instagram Filter",
+      "gold": "Jazz Rap",
+      "predicted": "Trap",
+      "vote_confidence": 1.0,
+      "gold_label_in_top5": false,
+      "neighbours": [
+        {
+          "artist": "i.v.",
+          "silver": "Trap",
+          "cosine": 1.0
+        },
+        {
+          "artist": "Swords2",
+          "silver": "Trap",
+          "cosine": 0.9533
+        },
+        {
+          "artist": "Yung Bruh",
+          "silver": "Trap",
+          "cosine": 0.9379
+        },
+        {
+          "artist": "xxffcyuvcui",
+          "silver": "Trap",
+          "cosine": 0.8845
+        },
+        {
+          "artist": "Antwon",
+          "silver": "Boom Bap",
+          "cosine": 0.8544
+        }
+      ]
+    }
+  ],
+  "calibration": {
+    "temperature": 23.35,
+    "note": "vote shares floor-smoothed at 1e-6 before log; T fitted on the same 36 rows the ECE is measured on (n too small for a held-out calibration split) \u2014 stated as a limitation",
+    "ece_10bin_before": 0.7037,
+    "ece_10bin_after": 0.0326,
+    "ece_15bin_before": 0.7037,
+    "ece_15bin_after": 0.0326,
+    "reliability_10bin_before": [
+      [
+        0.05,
+        null,
+        null,
+        0
+      ],
+      [
+        0.15000000000000002,
+        null,
+        null,
+        0
+      ],
+      [
+        0.25,
+        null,
+        null,
+        0
+      ],
+      [
+        0.35000000000000003,
+        1.0,
+        0.3333333333333333,
+        1
+      ],
+      [
+        0.45,
+        null,
+        null,
+        0
+      ],
+      [
+        0.55,
+        null,
+        null,
+        0
+      ],
+      [
+        0.6500000000000001,
+        0.07692307692307693,
+        0.6666666666666666,
+        13
+      ],
+      [
+        0.75,
+        null,
+        null,
+        0
+      ],
+      [
+        0.8500000000000001,
+        null,
+        null,
+        0
+      ],
+      [
+        0.95,
+        0.22727272727272727,
+        1.0,
+        22
+      ]
+    ],
+    "reliability_10bin_after": [
+      [
+        0.05,
+        null,
+        null,
+        0
+      ],
+      [
+        0.15000000000000002,
+        0.19444444444444445,
+        0.16188184820246276,
+        36
+      ],
+      [
+        0.25,
+        null,
+        null,
+        0
+      ],
+      [
+        0.35000000000000003,
+        null,
+        null,
+        0
+      ],
+      [
+        0.45,
+        null,
+        null,
+        0
+      ],
+      [
+        0.55,
+        null,
+        null,
+        0
+      ],
+      [
+        0.6500000000000001,
+        null,
+        null,
+        0
+      ],
+      [
+        0.75,
+        null,
+        null,
+        0
+      ],
+      [
+        0.8500000000000001,
+        null,
+        null,
+        0
+      ],
+      [
+        0.95,
+        null,
+        null,
+        0
+      ]
+    ]
+  },
+  "power_analysis": {
+    "note": "Computed on the advisory silver pool (grading_eligible=False). The quantity is CI WIDTH as a function of n, which is a property of sample size, not of label correctness.",
+    "empirical_curve": [
+      {
+        "n": 25,
+        "mean_ci95_width": 0.2729,
+        "half_width": 0.1365,
+        "source": "silver",
+        "grading_eligible": false
+      },
+      {
+        "n": 50,
+        "mean_ci95_width": 0.2036,
+        "half_width": 0.1018,
+        "source": "silver",
+        "grading_eligible": false
+      },
+      {
+        "n": 100,
+        "mean_ci95_width": 0.1456,
+        "half_width": 0.0728,
+        "source": "silver",
+        "grading_eligible": false
+      },
+      {
+        "n": 250,
+        "mean_ci95_width": 0.0925,
+        "half_width": 0.0462,
+        "source": "silver",
+        "grading_eligible": false
+      },
+      {
+        "n": 500,
+        "mean_ci95_width": 0.0655,
+        "half_width": 0.0328,
+        "source": "silver",
+        "grading_eligible": false
+      },
+      {
+        "n": 1000,
+        "mean_ci95_width": 0.0466,
+        "half_width": 0.0233,
+        "source": "silver",
+        "grading_eligible": false
+      }
+    ],
+    "empirical_base_rate": 0.8258,
+    "worst_case_curve_p50": [
+      {
+        "n": 25,
+        "half_width_p50": 0.196
+      },
+      {
+        "n": 50,
+        "half_width_p50": 0.1386
+      },
+      {
+        "n": 100,
+        "half_width_p50": 0.098
+      },
+      {
+        "n": 250,
+        "half_width_p50": 0.062
+      },
+      {
+        "n": 500,
+        "half_width_p50": 0.0438
+      },
+      {
+        "n": 1000,
+        "half_width_p50": 0.031
+      }
+    ],
+    "min_detectable_delta_at_n50_empirical": 0.2036,
+    "min_detectable_delta_at_n50_worst_case": 0.2772,
+    "n_required_for_pm_0_05_worst_case": 385
+  },
+  "cohort_stratified": {
+    "1990s": {
+      "n": 6,
+      "accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "2000s": {
+      "n": 5,
+      "accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "2010s": {
+      "n": 18,
+      "accuracy": 0.2222,
+      "ci95": [
+        0.0556,
+        0.4444
+      ]
+    },
+    "2020s": {
+      "n": 7,
+      "accuracy": 0.4286,
+      "ci95": [
+        0.1429,
+        0.8571
+      ]
+    }
+  }
+}
